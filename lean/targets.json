@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-204629-661C-ErdosSelfridgeSuccessiveRatiosHaveInfiniteLimsup",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fdc0dc604fae390b36186d24092cd962ded64f23aa4165c11248853f02a45a4d",
+      "source": {
+        "revision": "a2cc0a0803837156bb33e17243f4f5d9fcd50538",
+        "path": "README.md",
+        "sha256": "49b3ef3e648390a02d40fe7875360a591174fc2231f9fd68a02b2633e86e3666",
+        "authors": [
+          "E. F. Ecklund Jr.",
+          "Paul Erdős",
+          "J. L. Selfridge"
+        ],
+        "locator": "Printed p. 647 (PDF p. 1), equation (1).",
+        "prior_credit": "Conjecture posed by Ecklund, Erdős, and Selfridge (1974). Printed p. 647 (PDF p. 1), equation (1)."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is it true that $\\displaystyle\\limsup_{k\\to\\infty}\\frac{g(k+1)}{g(k)}=+\\infty$?",
+          "title": "Infinite upper limit of successive ratios of the Erdős–Selfridge function",
+          "value": "This asks whether arbitrarily late successive ratios can exceed every real bound."
+        },
+        "zh": {
+          "statement": "是否有 $\\displaystyle\\limsup_{k\\to\\infty}\\frac{g(k+1)}{g(k)}=+\\infty$？",
+          "title": "Erdős–Selfridge 函数相邻项比值的上极限为无穷大",
+          "value": "这项猜想询问相邻项比值是否在任意靠后的区间里仍能超过任给的实数界。"
+        }
+      }
+    }
+  }
 }
